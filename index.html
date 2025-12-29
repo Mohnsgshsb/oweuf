@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>منصة العلوم | تسجيل طالب</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="center">
+<div class="glass card">
+<h2>🚀 منصة العلوم</h2>
+<input id="email" placeholder="الإيميل">
+<input id="password" type="password" placeholder="كلمة السر">
+<select id="stage">
+<option value="100">أولى إعدادي</option>
+<option value="200">تانية إعدادي</option>
+<option value="300">تالتة إعدادي</option>
+<option value="400">أولى ثانوي</option>
+<option value="500">تانية ثانوي</option>
+<option value="600">تالتة ثانوي</option>
+</select>
+<button class="btn" onclick="signup()">إنشاء حساب</button>
+<button class="btn secondary" onclick="login()">تسجيل دخول</button>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

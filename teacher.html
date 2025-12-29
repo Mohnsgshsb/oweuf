@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>لوحة المعلم</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sidebar glass">
+<a onclick="loadStudents()">👨‍🎓 الطلاب</a>
+<a onclick="loadMaterials()">📘 الملازم</a>
+<a onclick="loadVideos()">🎥 الفيديوهات</a>
+<a onclick="loadSchedule()">📅 المواعيد</a>
+<a onclick="logout()">🚪 خروج</a>
+</div>
+<div class="main">
+<div id="content" class="glass block"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="supabase.js"></script>
+<script src="teacher.js"></script>
+</body>
+</html>
